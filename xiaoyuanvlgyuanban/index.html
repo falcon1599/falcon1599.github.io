@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远vlg原版视频免费观看_短剧合集在线播放_高清剧情全集资源</title>
+<meta name="description" content="小远vlg原版视频免费观看聚合平台，提供小远vlg短剧合集在线播放、高清剧情全集与更新资讯，支持筛选检索与收藏追更。">
+<meta name="keywords" content="小远vlg原版视频免费观看,小远vlg短剧合集,短剧在线播放,高清剧情全集">
+<meta property="og:title" content="小远vlg原版视频免费观看_短剧合集在线播放_高清剧情全集资源">
+<meta property="og:description" content="小远vlg原版视频免费观看聚合平台，提供小远vlg短剧合集在线播放、高清剧情全集与更新资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-dark:#15425f;
+  --primary-light:#3d87b8;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d8;
+  --ink:#1c2733;
+  --ink-soft:#4a5a6a;
+  --line:#dce4ec;
+  --bg:#f4f7fa;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,66,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.9rem}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--primary);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--accent-soft);color:var(--primary-dark)}
+nav.main-nav a.active{background:var(--primary);color:#fff}
+
+/* Search bar */
+.search-bar{display:flex;gap:.5rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;flex:1;min-width:200px;max-width:330px}
+.search-bar input{border:none;outline:none;flex:1;font-size:.92rem;background:transparent;color:var(--ink);min-width:80px}
+.search-bar button{border:none;background:var(--primary);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s}
+.search-bar button:hover{background:var(--primary-dark)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  background:linear-gradient(120deg,#123a55 0%,#1f5f8b 55%,#2f7ba8 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,122,63,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#dceaf5;margin:0 0 1.4rem;max-width:56ch}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:none;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662e;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,122,63,.35);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);transform:translateY(-2px);color:#fff}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px)}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{margin:.7rem 0 0;font-size:.88rem;color:#d6e6f2}
+
+/* Sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0;color:var(--primary-dark);position:relative;padding-left:.85rem}
+.section-head h2::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:3px;background:linear-gradient(var(--primary),var(--accent))}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.93rem;max-width:62ch}
+.surface{background:var(--surface)}
+
+/* Filter tags */
+.tag-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.tag:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.tag.on{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* Card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(21,66,95,.06);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card-thumb{position:relative;overflow:hidden;background:#e6eef5}
+.card-thumb img{aspect-ratio:16/10;width:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(21,66,95,.86);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45;color:var(--ink)}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.28rem .7rem;
+  font-size:.78rem;cursor:pointer;display:inline-flex;align-items:center;gap:.25rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.mini-btn.liked{background:#fdece3;border-color:var(--accent);color:#b5561f}
+.mini-btn.saved{background:#e7f2fa;border-color:var(--primary-light);color:var(--primary-dark)}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--primary-dark);margin:.6rem 0 .9rem}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--primary);font-weight:800}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f9;color:var(--primary-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f6fafd}
+td:last-child,tbody tr:last-child td{border-bottom:none}
+
+/* FAQ */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f9fd}
+.faq-q .ico{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* Article list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.news-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s}
+.news-list li:hover{border-color:var(--primary-light);box-shadow:0 4px 14px rgba(21,66,95,.08)}
+.news-list time{flex:0 0 auto;font-size:.82rem;color:var(--accent);font-weight:700;width:88px}
+.news-list p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Footer */
+.site-footer{background:#12324a;color:#c6d8e6;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c6d8e6}
+.site-footer a:hover{color:#ffb382}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.83rem;color:#95b2c8}
+
+/* Toast + top button */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:300;
+  background:#123a55;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 28px rgba(18,58,85,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.15rem;cursor:pointer;z-index:200;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(21,66,95,.32);transition:background .2s,transform .2s;
+}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+.to-top.show{display:grid}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .header-inner{gap:.6rem;padding:.6rem 0}
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{display:none;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:.5rem}
+  nav.main-nav.show{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{border-radius:10px}
+  .search-bar{order:3;width:100%;max-width:none;flex:1 0 100%}
+  .hero{padding:2rem 0}
+  .grid{grid-template-columns:1fr 1fr;gap:1rem}
+  .news-list li{flex-direction:column;gap:.35rem}
+  .news-list time{width:auto}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">VV</span>小远vlg原版视频免费观看</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#collection" class="active">短剧合集</a></li>
+        <li><a href="#why">播放体验</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#qa">常见问题</a></li>
+        <li><a href="#news">更新资讯</a></li>
+      </ul>
+    </nav>
+    <form class="search-bar" id="searchForm" role="search" aria-label="搜索短剧合集">
+      <input type="search" id="searchInput" placeholder="搜索剧名 / 题材 / 关键词" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日更新 · 高清剧情合集</span>
+        <h1 id="heroTitle">小远vlg原版视频免费观看，把短剧合集看得更清楚</h1>
+        <p class="lead">这里聚合小远vlg原版视频免费观看有关的短剧合集与高清剧情全集，按题材、更新节奏与口碑做整理，打开页面即可检索、筛选、收藏并跟随更新，适合碎片时间连续追看。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#collection">浏览短剧合集</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="小远vlg原版视频免费观看短剧合集页面展示的高清剧情画面" loading="lazy">
+        <figcaption>短剧合集按剧集节奏编排，适合分段观看，剧情衔接清晰。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="collectionTitle">小远vlg短剧合集精选</h2>
+        <p>围绕小远vlg原版视频免费观看的合集列表，按题材标签快速定位，点击卡片可展开详情、点赞与收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="题材筛选">
+        <button class="tag on" data-tag="all">全部</button>
+        <button class="tag" data-tag="都市">都市情感</button>
+        <button class="tag" data-tag="悬疑">悬疑反转</button>
+        <button class="tag" data-tag="古装">古装传奇</button>
+        <button class="tag" data-tag="成长">青春成长</button>
+        <button class="tag" data-tag="喜剧">轻喜日常</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="都市" data-title="回到那年夏天的约定">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="都市情感短剧回到那年夏天的约定剧照，傍晚城市街道取景" loading="lazy">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>回到那年夏天的约定</h3>
+            <p>都市情感题材，以旧城改造为背景，讲述两位主角在十年后重逢并重新理解当初选择的故事，节奏紧凑、情绪层层递进。</p>
+            <div class="card-meta">
+              <span>共 48 集 · 已完结</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="218">赞 <b>218</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七个线索的沉默">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="悬疑反转短剧第七个线索的沉默剧照，暗调走廊场景" loading="lazy">
+            <span class="badge hot">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个线索的沉默</h3>
+            <p>悬疑反转题材，从一起旧档案里的缺页开始，逐集抛出线索，人物动机清晰，适合喜欢推理与信息回收的观众。</p>
+            <div class="card-meta">
+              <span>共 36 集 · 更新中</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="164">赞 <b>164</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="长街灯火照旧人">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516617442634-75371039cb3a?auto=format&fit=crop&w=640&q=70" alt="古装传奇短剧长街灯火照旧人剧照，灯火街市夜景" loading="lazy">
+            <span class="badge">古装</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火照旧人</h3>
+            <p>古装传奇题材，以市井长街为舞台，铺陈家族、师徒与市井人物的多条线索，服化与场景质感稳定。</p>
+            <div class="card-meta">
+              <span>共 60 集 · 已完结</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="132">赞 <b>132</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-title="少年与海风的课堂">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="青春成长短剧少年与海风的课堂剧照，海边天空与浪线" loading="lazy">
+            <span class="badge">成长</span>
+          </div>
+          <div class="card-body">
+            <h3>少年与海风的课堂</h3>
+            <p>青春成长题材，围绕海边小城的一所学校展开，聚焦少年之间的信任与分歧，台词自然、叙事温柔。</p>
+            <div class="card-meta">
+              <span>共 32 集 · 已完结</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="97">赞 <b>97</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="喜剧" data-title="楼下便利店的周三">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=70" alt="轻喜日常短剧楼下便利店的周三剧照，夜间便利店橱窗" loading="lazy">
+            <span class="badge">轻喜</span>
+          </div>
+          <div class="card-body">
+            <h3>楼下便利店的周三</h3>
+            <p>轻喜日常题材，以一家 24 小时便利店为舞台，每集一位新客人，节奏轻快，适合下饭和睡前放松。</p>
+            <div class="card-meta">
+              <span>共 24 集 · 更新中</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="121">赞 <b>121</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="加班的第八条街">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=640&q=70" alt="都市情感短剧加班的第八条街剧照，写字楼夜景灯光" loading="lazy">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>加班的第八条街</h3>
+            <p>都市情感题材，聚焦职场与家庭的时间冲突，用通勤、深夜食堂等场景串联叙事，细节贴近日常。</p>
+            <div class="card-meta">
+              <span>共 40 集 · 已完结</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="88">赞 <b>88</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="档案室里的雨季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=640&q=70" alt="悬疑反转短剧档案室里的雨季剧照，旧书与档案柜" loading="lazy">
+            <span class="badge hot">新更</span>
+          </div>
+          <div class="card-body">
+            <h3>档案室里的雨季</h3>
+            <p>悬疑反转题材，从一场连绵雨季里的归档失误写起，线索藏在细节里，结局回收合理，适合二刷。</p>
+            <div class="card-meta">
+              <span>共 30 集 · 更新中</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="76">赞 <b>76</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-title="山道边的毕业季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="青春成长短剧山道边的毕业季剧照，山间公路与晨光" loading="lazy">
+            <span class="badge">成长</span>
+          </div>
+          <div class="card-body">
+            <h3>山道边的毕业季</h3>
+            <p>青春成长题材，讲述一支支教小队在山村的三个月，人物关系朴素，情感落点真实不做作。</p>
+            <div class="card-meta">
+              <span>共 28 集 · 已完结</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-like="64">赞 <b>64</b></button>
+                <button class="mini-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的短剧合集，试试更换关键词或切回“全部”标签。</p>
+    </div>
+  </section>
+
+  <section id="why" class="surface" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=720&q=70" alt="小远vlg原版视频免费观看的播放页面在平板与手机上的适配效果" loading="lazy">
+        </figure>
+        <div>
+          <span class="eyebrow" style="background:var(--accent-soft);color:var(--primary-dark);border-color:var(--accent-soft)">播放体验</span>
+          <h2 id="whyTitle">为什么推荐通过合集页观看小远vlg原版视频</h2>
+          <p>短剧的真正难点不在“找到一段”，而在于连续追看时能否保持清晰的信息结构。我们按题材、集数与更新状态重新整理小远vlg原版视频免费观看相关内容，把同类作品放在一起，让选择成本更低。</p>
+          <ul class="check-list">
+            <li>剧集信息完整：集数、更新状态、题材标签统一呈现，减少来回跳转。</li>
+            <li>筛选与搜索并行：既可按题材标签快速收敛，也可直接输入剧名关键词检索。</li>
+            <li>收藏与点赞留痕：本页记录你的偏好，方便下次打开继续追更。</li>
+            <li>移动端优先排版：单列卡片、清晰按钮，手指操作区域充足。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="statsTitle">平台内容规模与更新节奏</h2>
+        <p>数据用于反馈合集整理的覆盖度，帮助观众判断更新是否稳定、题材是否齐全。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,280+</strong><span>已整理短剧合集</span></div>
+        <div class="stat"><strong>9,600+</strong><span>可检索单集条目</span></div>
+        <div class="stat"><strong>每日 18:00</strong><span>固定更新时段</span></div>
+        <div class="stat"><strong>36 类</strong><span>题材与风格标签</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="surface" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">小远vlg原版视频免费观看指南</h2>
+        <p>从检索到追更，五个步骤把观看流程理顺，避免反复搜索与遗漏剧集。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">小远vlg原版视频免费观看操作步骤说明</caption>
+          <thead>
+            <tr><th>步骤</th><th>操作方式</th><th>作用</th><th>建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>① 题材筛选</td><td>点击上方题材标签，如都市、悬疑</td><td>快速收敛候选合集</td><td>不确定口味时先用“全部”浏览</td></tr>
+            <tr><td>② 关键词检索</td><td>在顶部搜索框输入剧名或题材词</td><td>精确定位单个合集</td><td>关键词越短，命中越宽</td></tr>
+            <tr><td>③ 查看详情</td><td>核对集数、更新状态与简介</td><td>判断是否适合连续追看</td><td>优先选择已完结作品</td></tr>
+            <tr><td>④ 点亮收藏</td><td>点击卡片上的收藏按钮</td><td>保存追更清单</td><td>状态会即时变化并有提示</td></tr>
+            <tr><td>⑤ 跟随更新</td><td>日常查看更新资讯栏目</td><td>掌握新集与上新合集</td><td>固定时段刷新效率更高</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">短剧合集更新资讯</h2>
+        <p>记录近期合集整理、题材专题与观众反馈要点，帮助你把握更新节奏。</p>
+      </div>
+      <ul class="news-list">
+        <li><time datetime="2026-12-03">2026-12-03</time><p>“档案室里的雨季”进入更新中状态，本周新上线两集，悬疑线索进入回收阶段，建议连着看以避免遗漏细节。</p></li>
+        <li><time datetime="2026-12-01">2026-12-01</time><p>都市情感专题完成新一轮筛选，短剧合集列表新增两部完结作品，题材标签新增“轻喜日常”分组。</p></li>
+        <li><time datetime="2026-11-28">2026-11-28</time><p>站内搜索体验优化，支持按剧名关键字与题材词混合检索，输入即过滤，无结果时会给出明确提示。</p></li>
+        <li><time datetime="2026-11-25">2026-11-25</time><p>移动端卡片布局调整，单列显示更利于拇指操作，收藏与点赞按钮点按区域加大，减少误触。</p></li>
+        <li><time datetime="2026-11-21">2026-11-21</time><p>古装传奇合集“长街灯火照旧人”完结后补充人物关系梳理，方便新观众从第三集起迅速进入剧情。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="qa" class="surface" aria-labelledby="qaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="qaTitle">观看与使用常见问题</h2>
+        <p>关于小远vlg原版视频免费观看相关合集整理的常见疑问，点击问题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的合集如何保持更新？<span class="ico">+</span></button>
+        <div class="faq-a"><p>合集按固定节奏整理，每日傍晚集中处理新增与状态变更，更新资讯栏目会标注具体日期，便于对照查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想要的短剧怎么办？<span class="ico">+</span></button>
+        <div class="faq-a"><p>建议缩短关键词，只保留核心词；也可以先切回“全部”标签，再用题材分组逐层缩小范围。若仍无结果，页面会显示明确提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会有什么变化？<span class="ico">+</span></button>
+        <div class="faq-a"><p>点赞后数字会立即增加并切换为已赞样式，收藏后按钮会变为已收藏状态，两项操作都会在页面底部给出轻量提示，再次点击可取消。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上看体验好吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>页面采用移动端优先的响应式布局，窄屏下导航折叠、卡片单列排列，图片自适应容器宽度，阅读与点击都不需要放大页面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何把页面分享给朋友？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可使用页脚的复制链接功能，页面会给出复制成功提示；也可以直接分享当前地址，锚点会定位到对应的栏目位置。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小远vlg原版视频免费观看</h3>
+        <p style="margin:0;color:#c6d8e6">专注短剧合集的整理与检索体验，围绕小远vlg原版视频免费观看提供题材分类、状态标注与追更线索。</p>
+        <p style="margin:.8rem 0 0"><button class="mini-btn" id="copyLink" style="background:transparent;color:#ffd7ba;border-color:rgba(255,255,255,.35)">复制页面链接</button></p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#collection">短剧合集</a></li>
+          <li><a href="#why">播放体验</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#qa">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#collection">都市情感短剧</a></li>
+          <li><a href="#collection">悬疑反转短剧</a></li>
+          <li><a href="#collection">古装传奇短剧</a></li>
+          <li><a href="#collection">青春成长短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#guide">检索与筛选方法</a></li>
+          <li><a href="#qa">收藏与点赞说明</a></li>
+          <li><a href="#qa">移动端适配说明</a></li>
+          <li><a href="#news">更新节奏公告</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 小远vlg原版视频免费观看 · 短剧合集整理与观看体验优化</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 卡片筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagRow .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okKw = (kw === '') || (text.indexOf(kw) > -1);
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+      showToast('已切换到「' + btn.textContent + '」');
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(visible > 0 ? ('找到 ' + visible + ' 个相关合集') : '未找到相关合集，请更换关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var numEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入追更清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.left='-9999px';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始过滤 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小远vlg原版视频免费观看",
+  "url": "https://example.com/",
+  "description": "小远vlg原版视频免费观看聚合平台，提供小远vlg短剧合集在线播放、高清剧情全集与更新资讯，支持筛选检索与收藏追更。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "小远vlg原版视频免费观看",
+    "url": "https://example.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70"
+    }
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
