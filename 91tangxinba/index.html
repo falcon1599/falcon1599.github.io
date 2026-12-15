@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91糖芯_手工糖果伴手礼_低糖果味糖品牌</title>
+<meta name="description" content="91糖芯是专注低糖手工糖果的伴手礼品牌，提供果味硬糖、牛轧糖、喜糖定制与节日礼盒，支持企业团购与全国配送。">
+<meta name="keywords" content="91糖芯,手工糖果,低糖糖果,果味糖,伴手礼,喜糖定制">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="91糖芯_手工糖果伴手礼_低糖果味糖品牌">
+<meta property="og:description" content="91糖芯专注低糖手工糖果与定制伴手礼，果味硬糖、牛轧糖、节日礼盒一站配齐。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e0567a'/%3E%3Ccircle cx='11' cy='12' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#e0567a;
+  --brand-deep:#b83a5e;
+  --brand-soft:#fde8ee;
+  --mint:#2f9e8f;
+  --mint-soft:#e3f5f1;
+  --ink:#2b2a33;
+  --ink-2:#5a5866;
+  --line:#e7e4ec;
+  --bg:#fdfbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(90,70,110,.10);
+  --shadow-lg:0 16px 44px rgba(90,70,110,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fff 0 26%,var(--brand) 27% 100%);
+  box-shadow:0 0 0 3px var(--brand-soft);
+  flex:0 0 auto;
+}
+.logo small{font-weight:500;font-size:.72rem;color:var(--ink-2);letter-spacing:.02em;}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:2.75rem;height:2.75rem;border:1px solid var(--line);
+  border-radius:12px;background:var(--card);cursor:pointer;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:1.15rem;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep);}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.55rem 1.1rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;font-weight:700;font-size:.92rem;
+  box-shadow:0 6px 16px rgba(224,86,122,.32);
+  transition:transform .18s,box-shadow .18s;
+  white-space:nowrap;
+}
+.header-cta:hover{color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,86,122,.4);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,var(--brand-soft) 0%,transparent 62%),
+    radial-gradient(700px 420px at 96% 18%,var(--mint-soft) 0%,transparent 58%),
+    linear-gradient(180deg,#fffdfc 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+.badge{
+  font-size:.78rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  box-shadow:0 2px 8px rgba(90,70,110,.06);
+}
+.badge.b1{background:var(--brand-soft);border-color:#f7c9d7;color:var(--brand-deep);}
+.badge.b2{background:var(--mint-soft);border-color:#bfe6de;color:#1f7a6e;}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);
+  line-height:1.24;margin:.2rem 0 1rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand-deep);position:relative;}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;
+  background:linear-gradient(90deg,rgba(224,86,122,.28),rgba(47,158,143,.24));
+  border-radius:6px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 24px rgba(224,86,122,.34);}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px rgba(224,86,122,.42);}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.hero-stats strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep);line-height:1.3;}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;background:var(--card);border-radius:14px;padding:.7rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);
+}
+.float-card .ico{width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;font-size:.9rem;background:var(--brand-soft);}
+.float-card.fc1{left:-.6rem;bottom:1.4rem;animation:floaty 5s ease-in-out infinite;}
+.float-card.fc2{right:-.4rem;top:1.2rem;animation:floaty 6s ease-in-out infinite .6s;}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--mint);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.34;margin:.1rem 0 .7rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.6rem;
+}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:#f0a9bd;color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(224,86,122,.3);}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem 1rem;
+  margin-left:auto;min-width:min(280px,100%);
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;font-family:inherit;
+  padding:.35rem 0;flex:1;min-width:0;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--mint);color:#fff;border-radius:999px;
+  padding:.45rem .95rem;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:background .18s;
+}
+.search-box button:hover{background:#25857a;}
+
+/* Product grid */
+.grid-products{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f4c6d5;}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft);}
+.card-media img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;font-size:.72rem;font-weight:800;
+  padding:.24rem .62rem;border-radius:999px;background:rgba(255,255,255,.92);color:var(--brand-deep);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{font-size:1.04rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.5rem;}
+.price{font-weight:800;color:var(--brand-deep);font-size:1rem;}
+.price small{font-weight:600;color:var(--ink-2);font-size:.76rem;}
+.card-acts{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.34rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.28rem;font-family:inherit;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:#f0a9bd;color:var(--brand-deep);}
+.icon-btn.liked{background:var(--brand-soft);border-color:#f4b6c9;color:var(--brand-deep);}
+.icon-btn.saved{background:var(--mint-soft);border-color:#bfe6de;color:#1f7a6e;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);font-size:.95rem;
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.craft-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem;}
+.craft-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start;
+  transition:box-shadow .2s,transform .2s;
+}
+.craft-list li:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.craft-list .num{
+  flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.86rem;
+}
+.craft-list h3{margin:0 0 .15rem;font-size:.98rem;}
+.craft-list p{margin:0;font-size:.86rem;color:var(--ink-2);}
+
+/* Process timeline */
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;}
+.process-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.process-item:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.process-item::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--mint));
+}
+.process-item .step{font-size:.74rem;font-weight:800;letter-spacing:.12em;color:var(--mint);}
+.process-item h3{margin:.35rem 0 .4rem;font-size:1rem;}
+.process-item p{margin:0;font-size:.86rem;color:var(--ink-2);}
+
+/* News / article */
+.news-list{display:grid;gap:1.1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#f4c6d5;}
+.news-date{
+  text-align:center;background:var(--brand-soft);border-radius:12px;padding:.6rem .8rem;
+  color:var(--brand-deep);font-weight:800;line-height:1.2;min-width:4.2rem;
+}
+.news-date span{display:block;font-size:.68rem;font-weight:600;color:var(--ink-2);}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  transition:color .18s,background .18s;
+}
+.faq-q:hover{color:var(--brand-deep);background:#fff8fa;}
+.faq-q .sign{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.95rem;transition:transform .22s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:24rem;padding:0 1.1rem 1.1rem;}
+
+/* Comment / CTA */
+.cta-band{
+  background:linear-gradient(135deg,#2b2a33 0%,#4a2b3c 55%,#2f5b55 100%);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:rgba(255,255,255,.82);margin:0 0 1.1rem;max-width:34rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+
+/* Footer */
+.site-footer{background:#1f1e26;color:#c9c6d2;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;color:#a9a6b6;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.86rem;}
+.site-footer a{color:#c9c6d2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8f8c9d;
+}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2b2a33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(224,86,122,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,30,38,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1rem;z-index:300;
+  opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:var(--card);border-radius:20px;padding:1.6rem;width:min(460px,100%);
+  box-shadow:var(--shadow-lg);transform:translateY(12px);transition:transform .22s;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin:0 0 .4rem;font-size:1.15rem;}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem;}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.92rem;padding:.7rem .9rem;
+  border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;color:var(--ink);
+  background:#fcfbfd;
+}
+.modal textarea{min-height:5.4rem;resize:vertical;}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--mint);border-color:transparent;}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .process-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.25rem;}
+  .main-nav a{padding:.7rem .9rem;border-radius:12px;}
+  .header-cta{display:none;}
+  .split{grid-template-columns:1fr;}
+  .grid-products{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;}
+  .search-box{margin-left:0;width:100%;min-width:0;}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;}
+  .float-card{font-size:.74rem;padding:.5rem .7rem;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{text-align:left;display:inline-flex;gap:.4rem;align-items:baseline;min-width:0;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .process-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .float-card.fc1,.float-card.fc2{position:static;margin-top:.7rem;display:inline-flex;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91糖芯 首页">
+      <span class="dot" aria-hidden="true"></span>
+      91糖芯<small>手工低糖果品</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#products" class="active">糖果系列</a></li>
+        <li><a href="#craft">工艺标准</a></li>
+        <li><a href="#process">口味研发</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约礼盒方案</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="badge-row">
+          <span class="badge b1">低糖配方 · 减糖不腻</span>
+          <span class="badge b2">手工熬制 · 小锅出品</span>
+          <span class="badge">支持一对一定制</span>
+        </div>
+        <h1 id="heroTitle">91糖芯，把一颗糖做成年节里<em>拿得出手</em>的心意</h1>
+        <p class="lead">91糖芯专注低糖手工糖果与伴手礼组合，从果味硬糖、牛轧糖到喜糖礼盒，坚持小批量熬制、当季果料入锅、独立包装锁香。我们相信甜味可以有分寸，包装可以有讲究，送出去的东西更要经得起拆开那一刻的端详。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看糖果系列</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>23 种</strong><span>在售主推口味</span></div>
+          <div><strong>7 天</strong><span>定制方案出稿</span></div>
+          <div><strong>36 城</strong><span>常温直达配送</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1499195333224-3ce974eecb47?auto=format&fit=crop&w=900&q=80" alt="91糖芯手工糖果礼盒与彩色果味硬糖静物陈列" loading="eager" width="900" height="675">
+        <div class="float-card fc1"><span class="ico" aria-hidden="true">🍬</span>当季果料现熬</div>
+        <div class="float-card fc2"><span class="ico" aria-hidden="true">🎀</span>礼盒可定制封套</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Candy Series</span>
+        <h2 id="productsTitle">91糖芯糖果系列：按场景挑选，也按口味挑选</h2>
+        <p>每款糖果都标注了含糖比例、主要果料与适用场景。你可以用下方标签筛选，或直接搜索口味关键词，页面会即时过滤出对应的 91糖芯产品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="hard" type="button">果味硬糖</button>
+        <button class="chip" data-filter="nougat" type="button">牛轧糖</button>
+        <button class="chip" data-filter="gift" type="button">伴手礼盒</button>
+        <button class="chip" data-filter="wedding" type="button">喜糖定制</button>
+        <button class="chip" data-filter="soft" type="button">软糖</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索口味，例如：白桃、海盐、抹茶" aria-label="搜索糖果口味">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid-products" id="productGrid">
+        <article class="card" data-cat="hard" data-keywords="白桃 水蜜桃 果味硬糖 低糖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=700&q=80" alt="91糖芯白桃果味硬糖的粉色透明糖体特写" loading="lazy" width="700" height="481">
+            <span class="card-tag">主打口味</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃海盐果味硬糖</h3>
+            <p>当季白桃浓缩汁入锅，收尾加一撮日晒海盐，甜味退得干净，回味带一点果皮的清酸。</p>
+            <div class="card-meta">
+              <span class="price">¥39 <small>/ 120g</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞白桃海盐果味硬糖">♡ <b>128</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏白桃海盐果味硬糖">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nougat" data-keywords="牛轧糖 抹茶 坚果 手工">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=700&q=80" alt="91糖芯抹茶坚果牛轧糖切面与整条陈列" loading="lazy" width="700" height="481">
+            <span class="card-tag">小锅熬制</span>
+          </div>
+          <div class="card-body">
+            <h3>宇治抹茶坚果牛轧糖</h3>
+            <p>低温慢熬奶基，拌入烘烤杏仁与腰果，抹茶粉后段加入，保住茶香不发苦，越嚼越清。</p>
+            <div class="card-meta">
+              <span class="price">¥46 <small>/ 150g</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞宇治抹茶坚果牛轧糖">♡ <b>96</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏宇治抹茶坚果牛轧糖">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-keywords="伴手礼 礼盒 节日 礼盒装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="91糖芯节日伴手礼盒内含六格糖果与手写卡片" loading="lazy" width="700" height="481">
+            <span class="card-tag">可定制</span>
+          </div>
+          <div class="card-body">
+            <h3>六格风味伴手礼盒</h3>
+            <p>硬糖、牛轧糖、软糖各两款混装，盒盖可换封套与烫金文字，适合节令走访与客户答谢。</p>
+            <div class="card-meta">
+              <span class="price">¥128 <small>/ 盒</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞六格风味伴手礼盒">♡ <b>174</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏六格风味伴手礼盒">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wedding" data-keywords="喜糖 定制 婚礼 席位卡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&fit=crop&w=700&q=80" alt="91糖芯婚礼喜糖定制小盒与红色缎带搭配" loading="lazy" width="700" height="481">
+            <span class="card-tag">喜糖定制</span>
+          </div>
+          <div class="card-body">
+            <h3>婚礼喜糖定制小盒</h3>
+            <p>按席位数量配比口味，配双方姓名与日期编号，可选哑光卡纸与丝带颜色，交付前逐盒抽检。</p>
+            <div class="card-meta">
+              <span class="price">¥19 <small>/ 盒起</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞婚礼喜糖定制小盒">♡ <b>88</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏婚礼喜糖定制小盒">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soft" data-keywords="软糖 树莓 果汁软糖 低糖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=700&q=80" alt="91糖芯树莓果汁软糖表面糖霜的成品照片" loading="lazy" width="700" height="481">
+            <span class="card-tag">零添加香精</span>
+          </div>
+          <div class="card-body">
+            <h3>树莓果汁软糖</h3>
+            <p>以果汁与果胶成型，不依赖香精提味，咬开是弹的，酱心一点酸解掉了整颗的甜腻。</p>
+            <div class="card-meta">
+              <span class="price">¥42 <small>/ 110g</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞树莓果汁软糖">♡ <b>112</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏树莓果汁软糖">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hard" data-keywords="柚子 蜂蜜 果味硬糖 低糖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1575224300306-1b8da36134ec?auto=format&fit=crop&w=700&q=80" alt="91糖芯蜂蜜柚子硬糖的浅黄色糖粒堆叠" loading="lazy" width="700" height="481">
+            <span class="card-tag">换季常备</span>
+          </div>
+          <div class="card-body">
+            <h3>蜂蜜柚子硬糖</h3>
+            <p>柚子皮油与蜂蜜同煮，糖体透亮、入口微苦回甘，适合长时间用嗓与换季时候随手含一颗。</p>
+            <div class="card-meta">
+              <span class="price">¥36 <small>/ 120g</small></span>
+              <span class="card-acts">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜂蜜柚子硬糖">♡ <b>75</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜂蜜柚子硬糖">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>暂时没有匹配的 91糖芯口味，换个关键词试试，比如“白桃”“抹茶”“礼盒”。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:linear-gradient(180deg,#fffdfc,#f7f4f9);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Craft Standard</span>
+        <h2 id="craftTitle">91糖芯的工艺标准：把“低糖”做成能尝出来的事实</h2>
+        <p>低糖不是少放一勺糖那么简单。糖少了，糖体的结构、香气留存与口感层次都要重新配比。91糖芯把每批糖的熬制曲线、入锅温度与冷却节奏写成记录，靠数据而不是感觉控制出品。</p>
+        <ul class="craft-list">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>减糖比例的取舍</h3>
+              <p>以白砂糖与麦芽糖浆配比下调作为起点，用果汁浓缩液与少量海藻糖补足甜度，避免“没味道的糖”。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>小锅熬制与批次可追溯</h3>
+              <p>单锅不超过固定克重，每锅留有温度与时间记录，出现问题可以回溯到具体批次与操作人。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>独立包装锁香</h3>
+              <p>糖果冷却后四小时内完成独立封装，减少吸潮与串味，礼盒拆开后每一颗都能保持初始风味。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3>抽检与交付留样</h3>
+              <p>出货前按比例抽检糖体完整性、封口强度与净含量，并留样保存，便于后续比对与沟通。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=800&q=80" alt="91糖芯工坊内师傅在铜锅中搅拌熬制糖果" loading="lazy" width="800" height="640">
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Flavor Development</span>
+        <h2 id="processTitle">一款新口味从想法到上架，91糖芯要走完这四步</h2>
+        <p>每年我们固定推出少量新口味，不追求数量，而追求每一款都能被记住。下面这四个环节，是 91糖芯内部一直在执行的研发流程。</p>
+      </div>
+      <div class="process-grid">
+        <article class="process-item">
+          <span class="step">STEP 01</span>
+          <h3>风味提案</h3>
+          <p>从当季果品与门店复购数据里找方向，先确定主调与尾韵，写清楚甜度区间与目标人群。</p>
+        </article>
+        <article class="process-item">
+          <span class="step">STEP 02</span>
+          <h3>小样试熬</h3>
+          <p>以最小克重反复试熬，调整糖浆比例与果料加入的时点，记录糖体硬度与香气衰减情况。</p>
+        </article>
+        <article class="process-item">
+          <span class="step">STEP 03</span>
+          <h3>盲测打分</h3>
+          <p>邀请内部员工与外部用户共同盲测，从甜度、酸感、咀嚼感、回味四项分别打分，未过线不推进。</p>
+        </article>
+        <article class="process-item">
+          <span class="step">STEP 04</span>
+          <h3>包装与量产</h3>
+          <p>确定礼盒规格与封套文案，制定包装作业顺序与抽检标准，进入稳定批次生产。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle" style="background:linear-gradient(180deg,#fffdfc,#f7f4f9);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Journal</span>
+        <h2 id="newsTitle">91糖芯品牌动态与选糖参考</h2>
+        <p>这里记录 91糖芯在口味、包装与节令搭配上的思考，也整理了一些关于如何挑糖果礼盒的实用建议，供你在下单前参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12<span>月 03</span></div>
+          <div>
+            <h3>冬季限定上线：桂圆红枣硬糖进入试销</h3>
+            <p>这一批把桂圆干与红枣熬成浓缩浆后再入糖，糖体颜色偏深、香气更暖。试销阶段先做了小批量铺货，反馈集中在“入口像热饮”，适合节前走访与办公室分享。我们正在收集甜度与硬度的比例意见，明年一月会根据数据决定是否转入常规线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<span>月 18</span></div>
+          <div>
+            <h3>伴手礼选糖的三个常见误区</h3>
+            <p>很多人挑伴手礼只看包装是否体面，却忽略了糖果在运输中的怕压与怕潮。91糖芯建议先确认送出方式与运输距离，再决定硬糖与牛轧糖的比例；另外，混装礼盒要留意口味跨度，冷酸与浓甜挤在一格里，先尝到的那颗往往决定了整盒的印象。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10<span>月 30</span></div>
+          <div>
+            <h3>91糖芯喜糖定制服务升级：支持席位卡合并交付</h3>
+            <p>针对婚礼场景，91糖芯把喜糖小盒与席位卡的信息登记合并为一套流程。新人只需提供人数与桌数，我们按口味偏好给出三种配比方案，并在交付前完成逐盒抽检。这项调整减少了婚庆团队与糖果供应方之间的反复确认，也降低了临近日期改动的沟通成本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 91糖芯，你可能想先问清楚的几件事</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页面底部的合作入口留言，我们会按顺序回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            91糖芯的低糖糖果，甜度是什么水平？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">我们的低糖系列整体比市面常规果味糖的甜度低一档，靠果汁浓缩与少量海藻糖补足风味，不会出现“甜味断档”。具体比例会写在产品说明里，方便你按口味偏好对照。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            礼盒定制最少多少盒起？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">封套与烫金定制为 50 盒起，单纯口味组合调整 20 盒起即可。50 盒以内通常 5 个工作日可以出样，7 天左右完成出稿与确认，旺季建议提前两周沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            常温运输糖果会不会化？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">硬糖与牛轧糖在常温运输中稳定性较好，软糖类夏季会采用隔热包装与冰袋配置。若收件地温度持续偏高，建议选择硬糖占比更高的组合，或者备注选择低温配送方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            可以只买礼盒里的某一个口味吗？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">可以。混合装之外，我们也提供单口味整袋装，页面中的果味硬糖、软糖与牛轧糖单品都能单独下单。如果你想把某个偏爱口味替换进礼盒，在备注里写明即可调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            企业团购能开票并分批交付吗？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">可以开具发票，也支持按部门或地区分批交付。我们会按批次提前核对数量与收货信息，交付时逐批确认签收，避免一次性到货造成的分装压力。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#8fe0d1;">Work With 91糖芯</span>
+          <h2 id="ctaTitle">想给年节、婚礼或客户挑一份不敷衍的甜？</h2>
+          <p>把场合、人数、预算区间告诉我们，91糖芯会在两天内给出两到三套口味与包装的组合建议，附上出样时间与交付周期。你也可以先点下面的按钮，把这一页的链接发给同事一起参考。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" type="button" id="openModalBtn">提交定制需求</button>
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=600&q=80" alt="91糖芯定制礼盒与糖果样品摆放效果" loading="lazy" width="600" height="400" style="border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.28);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91糖芯</h3>
+        <p>专注低糖手工糖果与定制伴手礼的糖果品牌。小锅熬制、独立包装、口味可调，服务年节走访、婚礼喜糖与企业团购场景。</p>
+        <p style="color:#8f8c9d;">营业时间：周一至周六 09:30 - 18:30</p>
+      </div>
+      <div>
+        <h3>糖果系列</h3>
+        <ul>
+          <li><a href="#products">果味硬糖</a></li>
+          <li><a href="#products">手工牛轧糖</a></li>
+          <li><a href="#products">果汁软糖</a></li>
+          <li><a href="#products">伴手礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <ul>
+          <li><a href="#craft">工艺标准</a></li>
+          <li><a href="#process">口味研发</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系合作</h3>
+        <ul>
+          <li><a href="#contact">提交定制需求</a></li>
+          <li>喜糖定制专线</li>
+          <li>企业团购对接</li>
+          <li>礼盒封套打样</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91糖芯 手工糖果品牌 · 保留所有权利</span>
+      <span>低糖配方 · 手工熬制 · 定制礼盒</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交 91糖芯定制需求</h3>
+    <p>填写场景与大致数量，我们会按顺序回复口味组合与打样安排。</p>
+    <input type="text" id="mfName" placeholder="怎么称呼您" aria-label="称呼">
+    <input type="text" id="mfScene" placeholder="使用场景，例如：婚礼喜糖 / 年节伴手礼" aria-label="使用场景">
+    <textarea id="mfNote" placeholder="口味偏好、数量、期望交付时间" aria-label="补充说明"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"91糖芯",
+  "alternateName":"91糖芯手工糖果",
+  "description":"91糖芯是专注低糖手工糖果与定制伴手礼的品牌，主营果味硬糖、牛轧糖、果汁软糖、伴手礼盒与婚礼喜糖。",
+  "slogan":"把甜味做成分寸，把心意做成细节",
+  "foundingDate":"2019",
+  "areaServed":"中国",
+  "url":"https://www.91tangxin.example/",
+  "logo":"https://www.91tangxin.example/logo.png",
+  "sameAs":["https://www.91tangxin.example/about"],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"91糖芯白桃海盐果味硬糖"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"91糖芯宇治抹茶坚果牛轧糖"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"91糖芯六格风味伴手礼盒"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"91糖芯婚礼喜糖定制小盒"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,cur=0;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)cur=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  },{passive:true});
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||card.dataset.cat===currentCat;
+      var kw=(card.dataset.keywords||'')+' '+card.textContent.toLowerCase();
+      var qOk=!q||kw.indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    var q=searchInput.value.trim();
+    showToast(q?'已筛选包含“'+q+'”的 91糖芯产品':'已展示全部 91糖芯产品');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');b.textContent=n-1;btn.innerHTML='♡ <b>'+(n-1)+'</b>';
+      }else{
+        btn.classList.add('liked');b.textContent=n+1;btn.innerHTML='♥ <b>'+(n+1)+'</b>';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');btn.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');btn.textContent='已收藏';
+        showToast('已收藏该口味，稍后可回来查看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可发给同事一起挑选');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 定制需求弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModalBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('mfName').focus();
+  });
+  document.getElementById('modalCancel').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var name=document.getElementById('mfName').value.trim();
+    if(!name){showToast('请先填写称呼，方便我们回复');return;}
+    mask.classList.remove('show');
+    document.getElementById('mfName').value='';
+    document.getElementById('mfScene').value='';
+    document.getElementById('mfNote').value='';
+    showToast('需求已提交，91糖芯会在两个工作日内回复');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>560);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
